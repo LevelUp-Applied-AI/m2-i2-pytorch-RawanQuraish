@@ -81,7 +81,7 @@ def main():
         'predicted': predictions_tensor.numpy().flatten()
     })
 
-    results_df.to_csv('output/predictions.csv', index=False)
+    results_df.to_csv('predictions.csv', index=False)
     print("Saved output/predictions.csv")
 
 
