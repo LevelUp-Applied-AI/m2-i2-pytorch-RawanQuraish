@@ -19,3 +19,26 @@ pip install torch --index-url https://download.pytorch.org/whl/cpu
 **Branch:** `integration-2/pytorch`
 
 **Submit:** PR URL → TalentLMS Unit 8 text field
+# PyTorch Housing Price Prediction - Documentation
+
+## 1. What the model predicts
+The model predicts the price of an apartment in Jordanian Dinars (price_jod).  
+It uses 5 input features:
+- `area_sqm`: Apartment area in square meters
+- `bedrooms`: Number of bedrooms
+- `floor`: Floor number
+- `age_years`: Building age in years
+- `distance_to_center_km`: Distance to city center in km
+
+## 2. Training configuration
+- Number of epochs: 100
+- Learning rate: 0.01
+- Optimizer: Adam
+- Loss function: MSELoss (Mean Squared Error)
+
+## 3. Training outcome
+- The loss decreased steadily during training.
+- Final loss: 1944616576.0000
+
+## 4. One behavioral observation
+- The loss decreased rapidly in the first 20 epochs and then gradually leveled off, indicating the model learned most patterns early on.
